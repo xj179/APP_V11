@@ -1,4 +1,8 @@
 {
   "version": 1,
-  "debug_mac": "00226e3bbb59,00226e3b70bd"
+  "debug_mac": "00226e3bbb59,00226e3b70bd",
+  "diagnosis_mac": "00226e3bbb59,00226e3b70bd",
+  "diagnosis_enabled": true,
+  "diagnosis_minutes": 60,
+  "diagnosis_round": 1
 }
